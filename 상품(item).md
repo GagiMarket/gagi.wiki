@@ -1,6 +1,6 @@
 * 상품(item) 정보를 등록할 수 있다.
   + 상품 정보
-    - 상품 이름(itemId)
+    - 상품 번호(itemId)
     - 상품 이름(itemName)
     - 상품 설명(itemDescription)
     - 카테고리(itemCategory)
