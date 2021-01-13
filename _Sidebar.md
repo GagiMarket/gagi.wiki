@@ -1,5 +1,6 @@
-### [Home](https://github.com/GagiMarket/gagi/wiki)
-### [프로젝트 규칙](https://github.com/GagiMarket/gagi/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%9C%EC%B9%99)
+#### [Home](https://github.com/GagiMarket/gagi/wiki)
+#### [프로젝트 규칙](https://github.com/GagiMarket/gagi/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%9C%EC%B9%99)
+#### [도메인 모델](https://github.com/GagiMarket/gagi/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8D%B8)
 ### 요구사항 정리
 * [상품(item)](https://github.com/GagiMarket/gagi/wiki/상품(item))
 
