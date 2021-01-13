@@ -1,0 +1,159 @@
+## 목차
+* [상품 등록]()
+* [상품 조회]()
+* [상품 수정]()
+* [상품 삭제]()
+
+## 상품 등록
+### Request
+#### URL 
+```http
+POST /api/items
+Host: localhost:8080
+```
+
+#### Parameter
+|Name|Type|Description|Required|
+|:---:|:---:|:---:|:---:|
+|itemName|String|상품 이름|true|
+|itemDescription|String|상품 설명|true|
+|itemCategory|String|상품 카테고리|true|
+|itemPrice|int|상품 가격|true|
+|itemLocation|String|상품 거래 지역|true|
+
+#### Example
+```http
+POST http://localhost:8080/api/items
+```
+
+```json
+{
+  "itemName": "에어팟 프로",
+  "itemDescription": "애플 이어폰",
+  "itemCategory": "전자기기",
+  "itemPrice": 340000,
+  "itemLocation": "가로수길"
+}
+```
+
+### Response
+```http
+201 Created
+```
+
+```json
+{
+  "itemId": 1,
+  "itemName": "에어팟 프로",
+  "itemDescription": "애플 이어폰",
+  "itemCategory": "전자기기",
+  "itemPrice": 340000,
+  "itemLocation": "가로수길"
+}
+```
+
+## 상품 조회
+### Request
+#### URL 
+```http
+GET /api/items
+Host: localhost:8080
+```
+
+#### Example
+```http
+GET http://localhost:8080/api/items
+```
+
+### Response
+```http
+200 OK
+```
+
+```json
+[
+  {
+    "itemId": 1,
+    "itemName": "에어팟 프로",
+    "itemDescription": "애플 이어폰",
+    "itemCategory": "전자기기",
+    "itemPrice": 340000,
+    "itemLocation": "가로수길"
+  },
+  {
+    "itemId": 2,
+    "itemName": "맥북 프로 16인치",
+    "itemDescription": "애플 노트북",
+    "itemCategory": "전자기기",
+    "itemPrice": 3000000,
+    "itemLocation": "강남"
+  }
+]
+```
+
+## 상품 수정
+### Request
+#### URL 
+```http
+PUT /api/items/{itemId}
+Host: localhost:8080
+```
+
+#### Parameter
+|Name|Type|Description|Required|
+|:---:|:---:|:---:|:---:|
+|itemName|String|상품 이름|true|
+|itemDescription|String|상품 설명|true|
+|itemCategory|String|상품 카테고리|true|
+|itemPrice|int|상품 가격|true|
+|itemLocation|String|상품 거래 지역|true|
+
+#### Example
+```http
+PUT http://localhost:8080/api/items/1
+```
+
+```json
+{
+  "itemName": "에어팟 프로",
+  "itemDescription": "애플 이어폰",
+  "itemCategory": "전자기기",
+  "itemPrice": 200000,
+  "itemLocation": "가로수길"
+}
+```
+
+### Response
+```http
+201 Created
+```
+
+```json
+{
+  "itemId": 1,
+  "itemName": "에어팟 프로",
+  "itemDescription": "애플 이어폰",
+  "itemCategory": "전자기기",
+  "itemPrice": 200000,
+  "itemLocation": "가로수길"
+}
+```
+
+## 상품 삭제
+### Request
+#### URL 
+```http
+DELETE /api/items/{itemId}
+Host: localhost:8080
+```
+
+#### Example
+```http
+DELETE http://localhost:8080/api/items/1
+```
+
+### Response
+```http
+200 OK
+```
+
