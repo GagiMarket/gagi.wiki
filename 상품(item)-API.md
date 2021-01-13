@@ -1,10 +1,10 @@
 ## 목차
-* [상품 등록]()
-* [상품 조회]()
-* [상품 수정]()
-* [상품 삭제]()
+* [상품 등록](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-등록)
+* [상품 조회](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-조회)
+* [상품 수정](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-수정)
+* [상품 삭제](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-삭제)
 
-## 상품 등록
+# 상품 등록
 ### Request
 #### URL 
 ```http
@@ -52,7 +52,7 @@ POST http://localhost:8080/api/items
 }
 ```
 
-## 상품 조회
+# 상품 조회
 ### Request
 #### URL 
 ```http
@@ -91,7 +91,7 @@ GET http://localhost:8080/api/items
 ]
 ```
 
-## 상품 수정
+# 상품 수정
 ### Request
 #### URL 
 ```http
@@ -139,7 +139,7 @@ PUT http://localhost:8080/api/items/1
 }
 ```
 
-## 상품 삭제
+# 상품 삭제
 ### Request
 #### URL 
 ```http
