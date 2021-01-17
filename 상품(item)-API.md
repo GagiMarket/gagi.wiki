@@ -1,6 +1,7 @@
 ## 목차
 * [상품 등록](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-등록)
-* [상품 조회](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-조회)
+* [상품 조회(전체 조회)](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-조회(전체-조회))
+* [상품 조회(단건 조회)](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-조회(단건-조회))
 * [상품 수정](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-수정)
 * [상품 삭제](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-삭제)
 
@@ -52,7 +53,7 @@ POST http://localhost:8080/api/items
 }
 ```
 
-# 상품 조회
+# 상품 조회(전체 조회)
 ### Request
 #### URL 
 ```http
@@ -89,6 +90,35 @@ GET http://localhost:8080/api/items
     "itemLocation": "강남"
   }
 ]
+```
+
+# 상품 조회(단건 조회)
+### Request
+#### URL 
+```http
+GET /api/items/{itemId}
+Host: localhost:8080
+```
+
+#### Example
+```http
+GET http://localhost:8080/api/items/1
+```
+
+### Response
+```http
+200 OK
+```
+
+```json
+{
+  "itemId": 1,
+  "itemName": "에어팟 프로",
+  "itemDescription": "애플 이어폰",
+  "itemCategory": "전자기기",
+  "itemPrice": 340000,
+  "itemLocation": "가로수길"
+}
 ```
 
 # 상품 수정
