@@ -9,7 +9,7 @@
 ### Request
 #### URL 
 ```http
-POST /api/items
+POST /api/v1.0/items
 Host: localhost:8080
 ```
 
@@ -24,7 +24,7 @@ Host: localhost:8080
 
 #### Example
 ```http
-POST http://localhost:8080/api/items
+POST http://localhost:8080/api/v1.0/items
 ```
 
 ```json
@@ -57,13 +57,13 @@ POST http://localhost:8080/api/items
 ### Request
 #### URL 
 ```http
-GET /api/items
+GET /api/v1.0/items
 Host: localhost:8080
 ```
 
 #### Example
 ```http
-GET http://localhost:8080/api/items
+GET http://localhost:8080/api/v1.0/items
 ```
 
 ### Response
@@ -96,13 +96,13 @@ GET http://localhost:8080/api/items
 ### Request
 #### URL 
 ```http
-GET /api/items/{itemId}
+GET /api/v1.0/items/{itemId}
 Host: localhost:8080
 ```
 
 #### Example
 ```http
-GET http://localhost:8080/api/items/1
+GET http://localhost:8080/api/v1.0/items/1
 ```
 
 ### Response
@@ -125,7 +125,7 @@ GET http://localhost:8080/api/items/1
 ### Request
 #### URL 
 ```http
-PUT /api/items/{itemId}
+PUT /api/v1.0/items/{itemId}
 Host: localhost:8080
 ```
 
@@ -140,7 +140,7 @@ Host: localhost:8080
 
 #### Example
 ```http
-PUT http://localhost:8080/api/items/1
+PUT http://localhost:8080/api/v1.0/items/1
 ```
 
 ```json
@@ -173,13 +173,13 @@ PUT http://localhost:8080/api/items/1
 ### Request
 #### URL 
 ```http
-DELETE /api/items/{itemId}
+DELETE /api/v1.0/items/{itemId}
 Host: localhost:8080
 ```
 
 #### Example
 ```http
-DELETE http://localhost:8080/api/items/1
+DELETE http://localhost:8080/api/v1.0/items/1
 ```
 
 ### Response
