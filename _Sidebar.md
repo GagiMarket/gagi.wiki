@@ -3,6 +3,6 @@
 #### [도메인 모델](https://github.com/GagiMarket/gagi/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8D%B8)
 ### 요구사항 정리
 * [상품(item)](https://github.com/GagiMarket/gagi/wiki/상품(item))
-
+* [회원(member)](https://github.com/GagiMarket/gagi/wiki/회원(member))
 ### API
 * [상품(item)](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API)
