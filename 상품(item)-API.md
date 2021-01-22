@@ -159,7 +159,7 @@ Host: localhost:8080
 
 #### Example
 ```http
-GET http://localhost:8080/api/v1.0/items/search?itemName=에어팟
+GET http://localhost:8080/api/v1.0/items/search?itemName=프로
 ```
 
 ### Response
@@ -168,18 +168,44 @@ GET http://localhost:8080/api/v1.0/items/search?itemName=에어팟
 ```
 
 ```json
-[  
-  {
-    "itemId": 1,
-    "itemName": "에어팟 프로",
-    "itemDescription": "애플 이어폰",
-    "itemCategory": "전자기기",
-    "itemPrice": 340000,
-    "itemLocation": "가로수길",
-    "registerDate": "2021-01-22T11:12:23.257554",
-    "updateDate": "2021-01-22T11:12:23.257554"
-  }
-]
+{
+    "content": [
+        {
+            "itemId": 1,
+            "itemName": "에어팟 프로",
+            "itemDescription": "애플 이어폰",
+            "itemCategory": "전자기기",
+            "itemPrice": 340000,
+            "itemLocation": "가로수길",
+            "registerDate": "2021-01-22T11:12:23.257554",
+            "updateDate": "2021-01-22T11:12:23.257554"
+        },
+        {
+            "itemId": 2,
+            "itemName": "맥북 프로 16인치",
+            "itemDescription": "애플 노트북",
+            "itemCategory": "전자기기",
+            "itemPrice": 3000000,
+            "itemLocation": "강남",
+            "registerDate": "2021-01-22T11:12:23.257554",
+            "updateDate": "2021-01-22T11:12:23.257554"
+        }
+    ],
+    "pageable": {
+
+    },
+    "totalPages": 1,
+    "totalElements": 1,
+    "last": true,
+    "size": 20,
+    "number": 0,
+    "sort": {
+
+    },
+    "numberOfElements": 1,
+    "first": true,
+    "empty": false
+}
 ```
 
 # 상품 수정
