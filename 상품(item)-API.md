@@ -1,7 +1,7 @@
 ## 목차
 * [상품 등록](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-등록)
-* [상품 조회(전체 조회)](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-조회(전체-조회))
-* [상품 조회(단건 조회)](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-조회(단건-조회))
+* [상품 조회(전체 조회)](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-조회)
+* [상품 조회(단건 조회)](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-조회)
 * [상품 수정](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-수정)
 * [상품 삭제](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API#상품-삭제)
 
