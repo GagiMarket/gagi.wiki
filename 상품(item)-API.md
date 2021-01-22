@@ -66,10 +66,10 @@ Host: localhost:8080
 
 #### Parameter
 |Name|Type|Description|default|Required|example|
-|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 |page|int|조회할 페이지 번호|0|false|/api/v1.0/items?page=0|
 |size|int|한 페이지 당 조회 개수|20|false|/api/v1.0/items?size=2|
-|sort|String|정렬 기준|ASC|false|/api/v1.0/items?sort=itemId,desc|
+|sort|String|정렬 기준|asc|false|/api/v1.0/items?sort=itemId,desc|
 
 #### Example
 ```http
