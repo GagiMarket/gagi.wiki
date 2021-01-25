@@ -1,4 +1,4 @@
-|name|field name|type|
+|Name|Field Name|Type|
 |:---:|:---:|:---:|
 |상품 번호|itemId|Long|
 |상품 이름|itemName|String|
