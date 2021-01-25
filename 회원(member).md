@@ -1,6 +1,6 @@
 ### 회원
 * 회원 등록을 할 수 있다.
-  + 회원 등록시 (아이디(이메일 형태):memberId, 비밀번호:memberPw, 전화번호:memberPhoneNumber, 주소:memberAddress)와 같은 정보들을 포함한다.
+  + 회원 등록시 (이메일:memberEmail, 비밀번호:memberPw, 전화번호:memberPhoneNumber, 주소:memberAddress)와 같은 정보들을 포함한다.
   + 아이디 검증하여 중복 회원을 검증할 수 있다.
   + 회원 등록시 비밀번호를 암호화되어 요청한다.
 * 회원은 로그인을 할 수 있다.
