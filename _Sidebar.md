@@ -6,3 +6,5 @@
 * [회원(member)](https://github.com/GagiMarket/gagi/wiki/회원(member))
 ### API
 * [상품(item)](https://github.com/GagiMarket/gagi/wiki/%EC%83%81%ED%92%88(item)-API)
+* [회원(member)](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API)
+
