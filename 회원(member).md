@@ -5,6 +5,8 @@
 |비밀번호|memberPw|String|
 |전화번호|memberPhoneNumber|String|
 |주소|memberAddress|String|
+|등록 일자|createdDate|LocalDateTime|
+|수정 일자|modifiedDate|LocalDateTime|
 
 * 회원 등록을 할 수 있다.
   + 회원 등록 시 (이메일, 비밀번호, 전화번호, 주소)와 같은 정보들을 포함한다.
