@@ -1,13 +1,13 @@
 ## 목차
-* [회원 기능]()
-  + [회원 등록]()
-  + [회원정보 조회(단건)]()
-  + [회원정보 수정]()
-  + [회원정보 삭제]()
-* [로그인 기능]()
-  + [로그인]()
-  + [이메일 중복확인]()
-  + [로그아웃]()
+* [회원 기능](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원-등록)
+  + [회원 등록](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원-등록)
+  + [회원정보 조회(단건)](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원-조회단건-조회)
+  + [회원정보 수정](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원정보-수정)
+  + [회원정보 삭제](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원정보-삭제)
+* [로그인 기능](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#로그인-기능)
+  + [로그인](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#로그인)
+  + [이메일 중복확인](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#이메일-중복확인)
+  + [로그아웃](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#로그아웃)
 
 
 # 회원 기능
@@ -32,6 +32,7 @@ Host: localhost:8080
 POST http://localhost:8080/api/v1.0/members
 ```
 
+* **Body**
 ```json
 {
   "memberEmail": "im1004@gagi.com",
