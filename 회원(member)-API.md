@@ -1,7 +1,7 @@
 ## 목차
 * [회원 기능](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원-등록)
   + [회원 등록](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원-등록)
-  + [회원정보 조회(단건)](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원-조회단건-조회)
+  + [회원정보 조회(단건)](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원정보-조회단건-조회)
   + [회원정보 수정](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원정보-수정)
   + [회원정보 삭제](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#회원정보-삭제)
 * [로그인 기능](https://github.com/GagiMarket/gagi/wiki/%ED%9A%8C%EC%9B%90(member)-API#로그인-기능)
@@ -47,7 +47,7 @@ POST http://localhost:8080/api/v1.0/members
 200 OK
 ```
 
-## 회원 조회(단건 조회)
+## 회원정보 조회(단건 조회)
 ### Request
 #### URL 
 ```http
@@ -74,7 +74,7 @@ GET http://localhost:8080/api/v1.0/members/im1004@gagi.com
 }
 ```
 
-## 상품 수정
+## 회원정보 수정
 ### Request
 #### URL 
 ```http
