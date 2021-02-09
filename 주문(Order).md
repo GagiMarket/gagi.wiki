@@ -1,4 +1,10 @@
-
+# 주문
+|Name|Field Name|Type|
+|:---:|:---:|:---:|
+|주문번호|orderId|Long|
+|주문자|member|Member|
+|주문상품|item|Item|
+|주문일시|registDate|LocalDateTime|
 
 # 주문과 회원(N:1)
 * 회원은 여러개 상품의 주문서를 등록을 할 수 있다.
